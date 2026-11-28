@@ -1,0 +1,234 @@
+% This template is designed to offer an aesthetically pleasing resume that adheres to a formal and institutional tone.
+% Author: Christian Maria Giannetti
+
+\documentclass{resume}
+
+\usepackage[left=0.35in,top=0.2in,right=0.35in,bottom=0.3in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{footnote}
+\usepackage{changepage}
+\usepackage{fontawesome}
+\usepackage{url}
+\usepackage{tabularx}
+\usepackage{comment}
+
+\definecolor{navyblue}{RGB}{0,54,123}
+
+\newcommand{\PaperEntry}[7]{
+		\noindent #1, ``\href{#7}{#2}," \textit{#3} \textbf{#4}, #5 (#6).}
+
+\newcommand{\italicitem}[1]{\item{\textit{#1}}}
+\newcommand{\bolditem}[1]{\item{\textbf{#1}}}
+\newcommand{\plainitem}[1]{\item{#1}}
+\newcommand{\link}[2]{{\href{#1}{#2}}}
+\newcommand{\entry}[2]{#1 & #2 \tabularnewline}
+
+\newcommand{\tableEnv}[2]{%
+  \begin{rSection}{#1}
+    \begin{adjustwidth}{0.0in}{0.1in}
+      \begin{tabularx}{\linewidth}{@{} >{\bfseries}l @{\hspace{6ex}} X @{}}
+        #2
+      \end{tabularx}
+    \end{adjustwidth}
+  \end{rSection}
+}
+
+\name{\color{navyblue} Zhou (Joe) Lan}
+
+\begin{document}
+\vspace{-.3cm}
+\printPersonalInfo{
+  \personalInfo{\tag{Residence}\info{Boston Metropolitan Area}}
+  \personalInfo{\tag{E-mail}\info{zhou.joe.lan@gmail.com} \infoSeparator\tag{Telephone number}\info{+1 (404) 834-2768}}
+  \personalInfo{\tag{Website}\info{\url{https://lanzhoubwh.github.io/}}}
+  \personalInfo{\tag{Google Scholar}\info{\url{https://scholar.google.com/citations?user=fB87fIgAAAAJ&hl=en}}
+}
+}
+
+\tableEnv{Key Expertise}{
+    \entry{Large Database \\ Digital Health Analytics}{
+    Using real-world evidence data, including registry data, claims data, electronic health records (EHRs), and biobank data, for evaluating treatment effectiveness, patient trajectory modeling, and biomarker investigation.
+    }
+
+    \entry{Methodological Innovations \\ in Omics/Multimodal Data}{
+    Statistical and machine learning innovations in omics/multi-modal data for digital-endpoint investigation and outcome prediction using advanced machine learning/AI methods.
+    }
+
+        \entry{Clinical Trials Design, Analytics, \\Decision Support}{
+    Supporting late-phase clinical studies, including trial design, statistical analysis, and trial endpoint evaluation using rigorous statistical methodology.
+    }
+
+}
+\vspace{-.5cm}
+\begin{rSection}{Education}
+
+    \begin{rSubsectionNoBullet}{\bf North Carolina State University}{Department of Statistics}{PhD in Statistics; Concentration: Digital Imaging Statistics}{2015 -- 2019}
+        \italicitem{ }
+    \end{rSubsectionNoBullet}
+    \vspace{-.15cm}
+    \begin{rSubsectionNoBullet}{\bf Georgia Institute of Technology}{Department of Mathematics}{Master of Science in Statistics; Concentration: Industrial Engineering}{2012 -- 2015}
+        \italicitem{}
+    \end{rSubsectionNoBullet}
+    \vspace{-.15cm}
+    \begin{rSubsectionNoBullet}{\bf Zhejiang University}{College of Science}{Bachelor's Degree in Biology; Concentration: Bioengineering}{2008 -- 2012}
+        \italicitem{ }
+    \end{rSubsectionNoBullet}
+
+\end{rSection}
+\vspace{-.5cm}
+
+\begin{rSection}{Work Experience}
+
+\begin{rSubsection}{Sanofi}{Jan 2026 -- Present}{Associate Director, Real World Evidence Analytics}{Cambridge, MA}
+\setlength\itemsep{0.01em}
+\item Integrating novel health informatics techniques, including trial emulation and machine learning-based phenotyping, with advanced statistical methodologies, including causal inference and predictive modeling, to strengthen the RWE team's methodological toolkit.
+\item Leading the development of study protocols, statistical analysis plans (SAPs), and advanced analytics for observational studies based on claims and EHR data to evaluate treatment effectiveness and safety, including patient trajectory modeling and longitudinal outcome analyses across Sanofi therapeutic areas.
+\item Managing team activities, including work planning and prioritization, technical mentorship, cross-functional collaboration, stakeholder communication, and timely delivery of high-quality analytical outputs.
+\end{rSubsection}
+
+\begin{rSubsection}{Brigham and Women's Hospital, Harvard Medical School}{Oct 2022 -- Jan 2026}{Investigator; Faculty Member in Medicine}{Boston, MA}
+\setlength\itemsep{0.01em}
+\item Led statistical and digital innovations in imaging biomarker/digital endpoint investigation for neurological disease using machine learning methods.
+\item Served as a lead trial biostatistician in late-phase clinical trials and interventional studies, with responsibilities including protocol development, study design, analyses, clinical support, and publications.
+\item Led study protocol development, statistical analysis planning, and advanced analytics for interventional and observational studies based on EHR databases to evaluate biomarker predictive performance in cancer imaging, genetics, and cardiovascular disease.
+\end{rSubsection}
+
+\begin{rSubsection}{Center for Outcomes Research \& Evaluation, Yale School of Medicine}{Jul 2020 -- Sep 2022}{Faculty Statistician}{New Haven, CT}
+\setlength\itemsep{0.1em}
+\item Provided statistical support for Medicare claims analytics, healthcare quality measurement, and regulatory-grade modeling.
+\item Delivered statistical education and consultation for non-statistical members of the center, including physicians and trainees.
+\end{rSubsection}
+
+\begin{rSubsection}{Eli Lilly and Company}{May 2018 -- Aug 2018}{Ph.D. Statistics Intern}{Indianapolis, IN}
+\setlength\itemsep{0.1em}
+\item Developed patient classification using Bayesian non-parametric clustering.
+\end{rSubsection}
+\end{rSection}
+
+\tableEnv{Technical Skills}{
+    \entry{Programming Languages \& Tools}{
+        Python, R, C/C++, Bash, SAS, SQL, Slurm Workload Manager
+    }\\
+    \entry{Statistics \& Machine Learning}{
+        Survival Analysis, Bayesian Modeling, Probabilistic Graphical Models, Quantile Regression, 
+        Spatial Statistics, High-Dimensional Data Analysis, Causal Inference
+    }\\
+    \entry{Computation}{
+        High-Performance Computing, Parallel Computing, Algorithm Development
+    }\\
+    \entry{Therapeutic Areas}{
+        Radiology, Neurology, Cardiovascular Medicine, Oncology, Endocrinology
+    }
+}
+
+\tableEnv{Databases \& Data Sources with Hands-On Expertise}{
+    \entry{Claims \& EHR Databases}{
+        MarketScan, STATinMED, TriNetX
+    }\\
+    \entry{Biobank Databases}{
+        Human Connectome Project, UK Biobank
+    }\\
+    \entry{Registry Databases}{
+        National Inpatient Sample, Boston Scientific ALTITUDE Database, NCDR ICD Registry, Centers for Medicare and Medicaid Services data
+    }
+}
+
+\begin{rSection}{Representative Projects}
+
+
+
+
+
+\subsection*{\textcolor{navyblue}{EHR Databases for Evaluating Predictive Performance of Digital Biomarkers}}
+
+\begin{itemize}
+
+\item \textbf{Project 1 (CORE/Yale): Digital Cardiac Monitoring and Predictive Modeling for ICD Pacing Risk:} 
+\begin{itemize}
+    \setlength\itemsep{-0.15em}
+    \item Built study cohorts from multi-institutional cardiac device registry data, including Boston Scientific's ALTITUDE database and the NCDR ICD Registry, by architecting and implementing scalable analytic pipelines.
+    \item Led statistical modeling to identify predictors of right ventricular pacing, \textbf{a digital endpoint}, in patients receiving implantable cardioverter-defibrillators (ICDs), using variable selection and predictive modeling approaches.
+    \item Contributed expertise in \textbf{clinical device signal analytics, clinical interpretation, and validation} through collaboration with cardiologists, electrophysiologists, and device-engineering specialists.
+    \item Publication/Reports:
+    \begin{itemize}
+        \item \PaperEntry{Hummel JP, \underline{Lan Z}, Jones PW, Khera R, Stein K, Curtis JP, Akar J}{Predictors of Right Ventricular Pacing in Patients Undergoing Implantable Defibrillator Placement}{Journal of Cardiovascular Electrophysiology}{36}{4}{2025}{https://doi.org/10.1111/jce.16570}
+    \end{itemize}
+\end{itemize}
+\vspace{1cm}
+\item \textbf{Project 2 (BWH/HMS): Nuclear Imaging-Based Cardiovascular Digital Biomarkers for Clinical Cardiology:} 
+\begin{itemize}
+\setlength\itemsep{-0.15em}
+
+\item Contributed to clinical studies developing and validating \textbf{PET/SPECT imaging–based digital biomarkers} for coronary artery disease and cardiac amyloidosis.
+
+\item Applied \textbf{quantitative PET flow mapping, SPECT grading, and radiomics} to assess Coronary Artery Disease (CAD),  myocardial perfusion, amyloid burden, and therapy response.
+
+\item Collaborated with cardiology and nuclear medicine teams on:
+\begin{itemize}
+\setlength\itemsep{-0.15em}
+  \item \textbf{18F-Flurpiridaz PET relative flow reserve} for obstructive vs non-obstructive CAD;
+  \item \textbf{99mTc-PYP SPECT visual grades} for therapy response in transthyretin amyloidosis;
+  \item \textbf{18F-Florbetapir PET/CT radiomics} for amyloid regression after plasma-cell therapy.
+\end{itemize}
+
+\item Delivered statistical modeling, radiomics pipeline development, and prognostic biomarker analyses.
+
+\item {Representative Publications:}
+\begin{itemize}
+\setlength\itemsep{-0.2em}
+
+\item \PaperEntry{Lopez DM, Huck D, Divakaran S, Brown JM, Weber B, Lemley M, Builoff V, Shanbhag A, \underline{Lan Z}, Buckley C, Al-Mallah MH}{Utility of 18F-Flurpiridaz PET Relative Flow Reserve in Differentiating Obstructive From Nonobstructive Coronary Artery Disease}{Circulation: Cardiovascular Imaging}{18}{11}{2025}{https://doi.org/10.1161/CIRCIMAGING.125.018323}
+
+\item \PaperEntry{Pabón AJR, Clerc OF, Cuddy SA, Vijayakumar S, \underline{Lan Z}, Gaggin HK, Di Carli MF, Falk RH, Dorbala S}{Prognostic Value of 99mTc-PYP SPECT Visual Grade in Transthyretin Cardiac Amyloidosis on Stabilization Therapy}{Journal of Nuclear Cardiology}{51}{}{2025}{https://doi.org/10.1016/j.nuclcard.2025.102275}
+
+\item \PaperEntry{Bhattaru A, \underline{Lan Z}, Clerc OF, Cuddy S, Kijewski MF, Di Carli MF, Falk R, Dorbala S}{18F-Florbetapir PET/CT Radiomics To Characterize Changes in Myocardial Amyloid Burden Following Plasma Cell Therapy}{Journal of Nuclear Cardiology}{38}{}{2024}{https://doi.org/10.1016/j.nuclcard.2024.101999}
+
+\end{itemize}
+\end{itemize}
+
+
+\item \textbf{Project 3 (BWH/HMS): Non-Invasive MRI Digital Biomarkers/Endpoint for Tumor Profiling:} 
+\begin{itemize}
+    \setlength\itemsep{-0.3em}
+    \item Constructed real-world patient cohorts from clinical records to evaluate \textbf{clinical, molecular, and radiological predictors} of outcomes in astrocytoma and IDH-mutant glioma.
+    \item Applied \textbf{predictive modeling and survival analysis}, including weighted Cox models for non-proportional hazards, to assess associations with overall survival (OS) and progression-free survival (PFS).
+    \item Integrated \textbf{radiology, genomics, and clinical features} to support precision oncology and treatment response profiling.
+    \item Performed \textbf{multiple imputation} to address missing data and improve robustness of real-world evidence analyses.
+    \item Publications/Reports:
+    \begin{itemize}
+    \setlength\itemsep{-0.3em}
+        \item \PaperEntry{Aleksandra B. Lasica, \underline{Zhou Lan}, Julie J. Miller, Albert Jiao, Ian Pan, Loai Aker, Prem Prabhakar, Julia Japo, Alyssa Russ, Catharina Westergaard, Elisa Aquilanti, Ugonma Chukwueke}{Clinical, Molecular, and Radiological Predictors of Prognosis in Newly Diagnosed Astrocytoma, IDH-Mutant, WHO Grade 4}{Neuro-Oncology}{27}{9}{2025}{https://doi.org/10.1093/neuonc/noaf133}
+        \item \PaperEntry{Tyler A. Lanman, Gilbert Youssef, Raymond Huang, Rifaquat Rahman, Matthew DeSalvo, Thomas Flood, Elmira Hassanzadeh, Min Lang, Jason Lauer, Christopher Potter, Albert Jiao, Ian Pan, Daniel P. Cahill, \underline{Zhou Lan}, Juan Pablo Ospina, Vihang Nakhate, Natalie E. Stec, Diana Shi, Wenya Linda Bi, Samuel K. McBrayer, Isabel Arrillaga-Romany, Eudocia Q. Lee, Ugonma N. Chukwueke, Lakshmi Nayak, Deborah A. Forst, Elizabeth R. Gerstner, Justin T. Jordan, Jorg Dietrich, Julie J. Miller, Tracy T. Batchelor, David A. Reardon, Patrick Y. Wen, L. Nicolas Gonzalez Castro}{Ivosidenib for the Treatment of IDH1-Mutant Glioma, Grades 2 to 4: Tolerability, Predictors of Response, and Outcomes}{Neuro-Oncology Advances}{7}{1}{2025}{https://doi.org/10.1093/noajnl/vdac007}
+        \end{itemize}
+\end{itemize}
+
+\end{itemize}
+
+\end{rSection}
+
+\begin{rSection}{Publications}
+
+\begin{rSubsectionNoBullet}{\bf Peer-Reviewed Journals}{}
+\vspace{-.3cm}
+\begin{itemize}
+\setlength\itemsep{-0.2em}
+
+\item \PaperEntry{Hummel JP, \underline{Lan Z}, Jones PW, Khera R, Stein K, Curtis JP, Akar J}{Predictors of Right Ventricular Pacing in Patients Undergoing Implantable Defibrillator Placement}{Journal of Cardiovascular Electrophysiology}{36}{4}{2025}{https://doi.org/10.1111/jce.16570}
+
+\item \PaperEntry{Lopez DM, Huck D, Divakaran S, Brown JM, Weber B, Lemley M, Builoff V, Shanbhag A, \underline{Lan Z}, Buckley C, Al-Mallah MH}{Utility of 18F-Flurpiridaz PET Relative Flow Reserve in Differentiating Obstructive From Nonobstructive Coronary Artery Disease}{Circulation: Cardiovascular Imaging}{18}{11}{2025}{https://doi.org/10.1161/CIRCIMAGING.125.018323}
+
+\item \PaperEntry{Pabón AJR, Clerc OF, Cuddy SA, Vijayakumar S, \underline{Lan Z}, Gaggin HK, Di Carli MF, Falk RH, Dorbala S}{Prognostic Value of 99mTc-PYP SPECT Visual Grade in Transthyretin Cardiac Amyloidosis on Stabilization Therapy}{Journal of Nuclear Cardiology}{51}{}{2025}{https://doi.org/10.1016/j.nuclcard.2025.102275}
+
+\item \PaperEntry{Bhattaru A, \underline{Lan Z}, Clerc OF, Cuddy S, Kijewski MF, Di Carli MF, Falk R, Dorbala S}{18F-Florbetapir PET/CT Radiomics To Characterize Changes in Myocardial Amyloid Burden Following Plasma Cell Therapy}{Journal of Nuclear Cardiology}{38}{}{2024}{https://doi.org/10.1016/j.nuclcard.2024.101999}
+
+\item \PaperEntry{Aleksandra B. Lasica, \underline{Zhou Lan}, Julie J. Miller, Albert Jiao, Ian Pan, Loai Aker, Prem Prabhakar, Julia Japo, Alyssa Russ, Catharina Westergaard, Elisa Aquilanti, Ugonma Chukwueke}{Clinical, Molecular, and Radiological Predictors of Prognosis in Newly Diagnosed Astrocytoma, IDH-Mutant, WHO Grade 4}{Neuro-Oncology}{27}{9}{2025}{https://doi.org/10.1093/neuonc/noaf133}
+
+\item \PaperEntry{Tyler A. Lanman, Gilbert Youssef, Raymond Huang, Rifaquat Rahman, Matthew DeSalvo, Thomas Flood, Elmira Hassanzadeh, Min Lang, Jason Lauer, Christopher Potter, Albert Jiao, Ian Pan, Daniel P. Cahill, \underline{Zhou Lan}, Juan Pablo Ospina, Vihang Nakhate, Natalie E. Stec, Diana Shi, Wenya Linda Bi, Samuel K. McBrayer, Isabel Arrillaga-Romany, Eudocia Q. Lee, Ugonma N. Chukwueke, Lakshmi Nayak, Deborah A. Forst, Elizabeth R. Gerstner, Justin T. Jordan, Jorg Dietrich, Julie J. Miller, Tracy T. Batchelor, David A. Reardon, Patrick Y. Wen, L. Nicolas Gonzalez Castro}{Ivosidenib for the Treatment of IDH1-Mutant Glioma, Grades 2 to 4: Tolerability, Predictors of Response, and Outcomes}{Neuro-Oncology Advances}{7}{1}{2025}{https://doi.org/10.1093/noajnl/vdac007}
+
+\end{itemize}
+\end{rSubsectionNoBullet}
+
+\end{rSection}
+
+\end{document}
