@@ -19,157 +19,154 @@ As both a lead investigator and collaborative team member in medical research, h
 ## Biobank studies supporting R&D biomarker investigation
 
 - <span style="background:#4C78A8;color:white;padding:2px 6px;border-radius:4px;">Neuroscience</span>  
-  Zhou L, Chen Y, Rushmore J, Zekelman L, Makris N, Rathi Y, Golby AJ, Zhang F, O'Donnell LJ.  
-  **Fiber Microstructure Quantile (FMQ) Regression: A Novel Statistical Approach for Analyzing White Matter Bundles from Periphery to Core.**  
+  **Zhou Lan**, Yuqian Chen, Jarrett Rushmore, Leo Zekelman, Nikos Makris, Yogesh Rathi, Alexandra J. Golby, Fan Zhang, Lauren J. O'Donnell.  
+  [**Fiber Microstructure Quantile (FMQ) Regression: A Novel Statistical Approach for Analyzing White Matter Bundles from Periphery to Core.**](https://doi.org/10.1162/imag_a_00569)  
   *Imaging Neuroscience*, 3:11, 2025.  
-  DOI: https://doi.org/10.1162/imaga00569
 
 - <span style="background:#4C78A8;color:white;padding:2px 6px;border-radius:4px;">Neuroscience</span>  
-  Legarreta JH et al.  
-  **Towards an Informed Choice of Diffusion MRI Image Contrasts for Cerebellar Segmentation.**  
+  Jon Haitz Legarreta, **Zhou Lan**, Yuqian Chen, Fan Zhang, Edward Yeterian, Nikos Makris, Jarrett Rushmore, Yogesh Rathi, Lauren J. O'Donnell.  
+  [**Towards an Informed Choice of Diffusion MRI Image Contrasts for Cerebellar Segmentation.**](https://doi.org/10.1002/hbm.70317)  
   *Human Brain Mapping*, 46(11), 2025.  
-  DOI: https://doi.org/10.1002/hbm.70317
 
 - <span style="background:#4C78A8;color:white;padding:2px 6px;border-radius:4px;">Neuroscience</span>  
-  Lan Z, Foster S, Charney M et al.  
-  **Neurometabolic Network (NMetNet) for Functional Neurological Disorder in Children and Adolescents.**  
-  *NeuroImage: Clinical*, 46, 2025.
+  **Zhou Lan**, Sheryl Foster, Molly Charney, Max van Grinsven, Katherine Breedlove, Kasia Kozlowska, Alexander Lin.  
+  [**Neurometabolic Network (NMetNet) for Functional Neurological Disorder in Children and Adolescents.**](https://doi.org/10.1016/j.nicl.2025.103767)  
+  *NeuroImage: Clinical*, 46, 2025.  
 
 - <span style="background:#4C78A8;color:white;padding:2px 6px;border-radius:4px;">Neuroscience</span>  
-  Beroukhim B et al.  
-  **A novel automated pipeline to assess MR spectroscopy quality control.**  
-  *Journal of Neuroimaging*, 35(1), 2025.
+  Bodhi Beroukhim, Skyler McComas, Julie M. Joyce, Luisa S. Schuhmacher, Inga Koerte, **Zhou Lan**, Alexander Lin.  
+  [**A Novel Automated Pipeline to Assess MR Spectroscopy Quality Control.**](https://doi.org/10.1111/jon.13246)  
+  *Journal of Neuroimaging*, 35(1), 2025.  
 
 - <span style="background:#72B7B2;color:white;padding:2px 6px;border-radius:4px;">Oncology</span>  
-  Youssef G et al.  
-  **Prognostic Significance of MGMT Promoter Methylation Status in IDH-mutant Glioma.**  
-  *Neuro-Oncology*, 2025.
+  Tyler A. Lanman, Gilbert Youssef, Raymond Huang, Rifaquat Rahman, Matthew DeSalvo, Thomas Flood, Elmira Hassanzadeh, Min Lang, Jason Lauer, Christopher Potter, Albert Jiao, Ian Pan, Daniel P. Cahill, **Zhou Lan**, Juan Pablo Ospina, Vihang Nakhate, Natalie E. Stec, Diana Shi, Wenya Linda Bi, Samuel K. McBrayer, Isabel Arrillaga-Romany, Eudocia Q. Lee, Ugonma N. Chukwueke, Lakshmi Nayak, Deborah A. Forst, Elizabeth R. Gerstner, Justin T. Jordan, Jorg Dietrich, Julie J. Miller, Tracy T. Batchelor, David A. Reardon, Patrick Y. Wen, L. Nicolas Gonzalez Castro.
 
 - <span style="background:#72B7B2;color:white;padding:2px 6px;border-radius:4px;">Oncology</span>  
-  Nakhate V et al.  
-  **Evaluation of Sex Differences in Survival Among Glioblastoma Patients Treated with Immune Checkpoint Inhibitors.**  
-  *Neuro-Oncology Advances*, 2025.
+  Vihang Nakhate, Catharina Westergaard, **Zhou Lan**, Aleksandra B. Lasica, Alona Muzikansky, Brooke Barlow, Alyssa Russ, Loai Aker, Albert Jiao, Ian Pan.  
+  [**Evaluation of Sex Differences in Survival Among Glioblastoma Patients Treated with Immune Checkpoint Inhibitors.**](https://doi.org/10.1093/noajnl/vdaf250)  
+  *Neuro-Oncology Advances*, 2025.  
 
 - <span style="background:#72B7B2;color:white;padding:2px 6px;border-radius:4px;">Oncology</span>  
-  Lasica AB et al.  
-  **Clinical, Molecular, and Radiological Predictors of Prognosis in Newly Diagnosed Astrocytoma, IDH-mutant, WHO Grade 4.**  
-  *Neuro-Oncology*, 27(9):2382–2398, 2025.
+  Lasica AB, **Zhou Lan**, Miller JJ, Russ A, Westergaard C, Lee EQ, Chukwueke U, Castro LNG, Figueroa JRM, Aquilanti E.  
+  [**Clinical and Radiographic Predictors of Prognosis in Astrocytoma, IDH-Mutant, WHO Grade 4.**](https://doi.org/10.1093/neuonc/noae165.0743)  
+  *Neuro-Oncology*, 26(Suppl 8):viii188–viii189, 2024.  
+
+- <span style="background:#72B7B2;color:white;padding:2px 6px;border-radius:4px;">Oncology</span>  
+  Aleksandra B. Lasica, **Zhou Lan**, Julie J. Miller, Albert Jiao, Ian Pan, Loai Aker, Prem Prabhakar, Julia Japo, Alyssa Russ, Catharina Westergaard, Elisa Aquilanti, Ugonma Chukwueke.  
+  [**Clinical, Molecular, and Radiological Predictors of Prognosis in Newly Diagnosed Astrocytoma, IDH-mutant, WHO Grade 4.**](https://doi.org/10.1093/neuonc/noaf133)  
+  *Neuro-Oncology*, 27(9):2382–2398, 2025.  
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Lopez DM et al.  
-  **Utility of 18F-Flurpiridaz PET Relative Flow Reserve in Differentiating Obstructive from Nonobstructive Coronary Artery Disease.**  
-  *Circulation: Cardiovascular Imaging*, 18(11): e018323, 2025.
+  Lopez DM, Huck DM, Divakaran S, Brown JM, Weber BN, Lemley M, Builoff V, Shanbhag A, **Zhou Lan**, Buckley C.  
+  [**Utility of 18F-Flurpiridaz PET Relative Flow Reserve in Differentiating Obstructive from Nonobstructive Coronary Artery Disease.**](https://doi.org/10.1161/circimaging.125.018323)  
+  *Circulation: Cardiovascular Imaging*, 18(11):e018323, 2025.  
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Hummel JP et al.  
-  **Predictors of Right Ventricular Pacing in Patients Undergoing Implantable Defibrillator Placement.**  
+  JP Hummel, **Zhou Lan**, William J. Hsu, and colleagues.  
+  [**Predictors of Right Ventricular Pacing in Patients Undergoing Implantable Defibrillator Placement.**](https://onlinelibrary.wiley.com/journal/15408159)  
   *Journal of Cardiovascular Electrophysiology*, 36(4), 2025.
-
-- <span style="background:#72B7B2;color:white;padding:2px 6px;border-radius:4px;">Oncology</span>  
-  Lasica AB et al.  
-  **Clinical and Radiographic Predictors of Prognosis in Astrocytoma, IDH-Mutant, WHO Grade 4.**  
-  *Neuro-Oncology*, 26(Suppl 8): viii188–viii189, 2024.
 
 ---
 
 ## Real-World Evidence Analytics
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  McGonagle B et al.  
-  **Association Between Active Cancer and Risk of Thrombotic and Cardiovascular Outcomes in Outpatients with COVID-19.**  
+  Behnood Bikdeli, Candrika D. Khairani, Darsiya Krishnathasan, Antoine Bejjani, André Armero, Anthony Tristani, Julia Davies, Nicole Porio, Ali A. Assi, Victor Nauffal, Umberto Campia, Zaid Almarzooq, Eric Wei, Aditya Achanta, Sirus J. Jesudasen, Bruce C. Tiu, Geno J. Merli, Orly Leiva, John Fanikos, Aditya Sharma, Alec Vishnevsky, Judith Hsia, Mark R. Nehler, James Welker, Marc P. Bonaca, Brett J. Carroll, **Zhou Lan**, Samuel Z. Goldhaber, Gregory Piazza.  
+  [**Major Cardiovascular Events After COVID-19: CORONA-VTE-Network Study.**](https://doi.org/10.1016/j.thromres.2023.05.019)  
+  *Thrombosis Research*, 228:94–104, 2023.
+
+- <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
+  Bridget McGonagle, Candrika D. Khairani, Darsiya Krishnathasan, Antoine Bejjani, Sina Rashedi, André Armero, Anthony Tristani, Nicole Porio, Ali A. Assi, Umberto Campia, Zaid Almarzooq, Eric Wei, Aditya Achanta, **Zhou Lan**, Behnood Bikdeli, Gregory Piazza.  
+  [**Association Between Active Cancer and Risk of Thrombotic and Cardiovascular Outcomes in Outpatients with COVID-19.**](https://www.ncbi.nlm.nih.gov/)  
   *TH Open*, 2025.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Bikdeli B et al.  
-  **Adjudicated Cardiovascular Events in Patients With COVID‐19.**  
-  *Journal of the American Heart Association*, 14(24): e044011, 2025.
+  Behnood Bikdeli, Darsiya Krishnathasan, Candrika D. Khairani, Antoine Bejjani, Nada Hamade, Umberto Campia, Julia Davies, Nicole Porio, Ali Assi, André Armero, Anthony Tristani, Marcos Ortiz-Rios, and **Zhou Lan**.  
+  [**Adjudicated Cardiovascular Events in Patients with COVID-19: Association with Vaccination Status and Changes over Time.**](https://doi.org/10.1161/JAHA.125.044011)  
+  *Journal of the American Heart Association*, 14(24):e044011, 2025.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Scimeca G et al.  
-  **Predictors of Venous Thromboembolic Events in Hospitalized Patients with COVID-19.**  
-  *Journal of Thrombosis and Thrombolysis*, 58(4):485–496, 2025.
-
-- <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Leyva H et al.  
-  **Non-O Blood Groups and Cardiovascular Outcomes in COVID-19.**  
+  Hannah Leyva, Nada Hamade, Darsiya Krishnathasan, Samuel Z. Goldhaber, James Welker, Brett J. Carroll, Marc P. Bonaca, **Zhou Lan**, Behnood Bikdeli, Gregory Piazza.  
+  [**Non-O Blood Groups and Cardiovascular Outcomes in COVID-19.**](https://doi.org/10.1016/j.jacadv.2025.101641)  
   *JACC: Advances*, 4(4):101641, 2025.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Bikdeli B et al.  
-  **Low Absolute Risk of Thrombotic and Cardiovascular Events in Outpatient Pregnant Women with COVID-19.**  
+  Behnood Bikdeli, Candrika D. Khairani, Darsiya Krishnathasan, Antoine Bejjani, **Zhou Lan**, Gregory Piazza.  
+  [**Low Absolute Risk of Thrombotic and Cardiovascular Events in Outpatient Pregnant Women with COVID-19.**](https://doi.org/10.1016/j.thromres.2024.04.001)  
   *Thrombosis Research*, 237:209–215, 2024.
 
 - <span style="background:#F58518;color:white;padding:2px 6px;border-radius:4px;">Endocrinology</span>  
-  Thurber EG et al.  
-  **Impact of Telemedicine Use on Subsequent Glycemic Control in Patients with Diabetes.**  
+  Ezra G. Thurber, **Zhou Lan**, Alexander Turchin.  
+  [**Impact of Telemedicine Use on Subsequent Glycemic Control in Patients with Diabetes.**](https://doi.org/10.2337/db24-1078-P)  
   *Diabetes*, 73(Suppl 1):1078-P, 2024.
 
 - <span style="background:#F58518;color:white;padding:2px 6px;border-radius:4px;">Endocrinology</span>  
-  Shah N et al.  
-  **Impact of Delays in Statin Therapy Due to Statin Nonacceptance on Cardiovascular Outcomes in Patients with Diabetes.**  
+  Nirav Shah, **Zhou Lan**, Seth S. Martin, C. Justin Brown, Alexander Turchin.  
+  [**Impact of Delays in Statin Therapy Due to Statin Nonacceptance on Cardiovascular Outcomes in Patients with Diabetes.**](https://doi.org/10.2337/db24-56-OR)  
   *Diabetes*, 73(Suppl 1):56-OR, 2024.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Brown CJ et al.  
-  **Assessment of Sex Disparities in Nonacceptance of Statin Therapy and LDL Cholesterol Levels Among Patients at High Cardiovascular Risk.**  
-  *JAMA Network Open*, 6(2): e231047, 2023.
+  C. Justin Brown, Lee-Shing Chang, Naoshi Hosomura, Shervin Malmasi, Fritha Morrison, Maria Shubina, **Zhou Lan**, Alexander Turchin.  
+  [**Assessment of Sex Disparities in Nonacceptance of Statin Therapy and LDL Cholesterol Levels Among Patients at High Cardiovascular Risk.**](https://doi.org/10.1001/jamanetworkopen.2023.1047)  
+  *JAMA Network Open*, 6(2):e231047, 2023.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Bikdeli B et al.  
-  **Major Cardiovascular Events After COVID-19: CORONA-VTE-Network Study.**  
-  *Thrombosis Research*, 228:94–104, 2023.
-  
+  **Zhou Lan**, Alexander Turchin.  
+  [**Impact of Possible Errors in NLP-Derived Data on Downstream Epidemiologic Analysis.**](https://doi.org/10.1093/jamiaopen/ooad111)  
+  *JAMIA Open*, 6(4), 2023.
+
+---
+
 ## Clinical Trials
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Pfeferman M et al.  
-  **Impact of Enduring Risk Factors on Efficacy and Safety of Extended Anticoagulation for Provoked Venous Thromboembolism.**  
+  Mariana Pfeferman, Sina Rashedi, Arvind K. Pandey, Darsiya Krishnathasan, Candrika D. Khairani, Antoine Bejjani, Ruth H. Morrison, Heather Hogan, Junyang Lou, John Fanikos, Nicole Porio, Lisa Rosenbaum, **Zhou Lan**, and the HI-PRO investigators.  
+  [**Impact of Enduring Risk Factors on Efficacy and Safety of Extended Anticoagulation for Provoked Venous Thromboembolism.**](https://doi.org/10.1016/j.thromres.2026.109588)  
   *Thrombosis Research*, 2026.
 
 - <span style="background:#E45756;color:white;padding:2px 6px;border-radius:4px;">Cardiology</span>  
-  Piazza G et al.  
-  **Apixaban for Extended Treatment of Provoked Venous Thromboembolism.**  
+  Gregory Piazza, Behnood Bikdeli, Arvind K. Pandey, Darsiya Krishnathasan, Candrika D. Khairani, Antoine Bejjani, Ruth H. Morrison, Sina Rashedi, **Zhou Lan**, and colleagues.  
+  [**Apixaban for Extended Treatment of Provoked Venous Thromboembolism.**](https://doi.org/10.1056/NEJMoaXXXX)  
   *New England Journal of Medicine*, 393(12):1166–1176, 2025.
 
-
 ## Statistical Methodology
+
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Yan L, Zhang X, Lan Z, Bandyopadhyay D, Wu Y, Alzheimer’s Disease Neuroimaging Initiative.  
-  **Variable Screening and Spatial Smoothing in Fréchet Regression with Application to Diffusion Tensor Imaging.**  
+  Lei Yan, Xin Zhang, **Zhou Lan**, Dipankar Bandyopadhyay, Yichao Wu, Alzheimer's Disease Neuroimaging Initiative.  
+  [**Variable Screening and Spatial Smoothing in Fréchet Regression with Application to Diffusion Tensor Imaging.**](https://doi.org/10.1214/24-AOAS1978)  
   *The Annals of Applied Statistics*, 19(1):655–679, 2025.
-  
+
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Roy A, Lan Z.  
-  **Double Soft-Thresholded Model for Multi-Group Scalar on Vector-Valued Image Regression.**  
+  Arkaprava Roy, **Zhou Lan**.  
+  [**Double Soft-Thresholded Model for Multi-Group Scalar on Vector-Valued Image Regression.**](https://doi.org/10.1214/24-BA1483)  
   *Bayesian Analysis*, 2026.
 
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Lan Z, Roy A, Alzheimer’s Disease Neuroimaging Initiative.  
-  **Spatial von-Mises Fisher Regression for Directional Data.**  
+  **Zhou Lan**, Arkaprava Roy, Alzheimer's Disease Neuroimaging Initiative.  
+  [**Spatial von-Mises Fisher Regression for Directional Data.**](https://doi.org/10.1080/00401706.2025.2519303)  
   *Technometrics*, 67(4):706–715, 2025.
 
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Lan Z, Bao L.  
-  **Multivariate Spatial Modeling for Predicting Missing HIV Prevalence Rates Among Key Populations.**  
-  *Journal of the Royal Statistical Society: Series A (Statistics in Society)*, 187(2), 2024.  
-  DOI: https://doi.org/10.1093/jrsssa/qnad113
+  **Zhou Lan**, Le Bao.  
+  [**Multivariate Spatial Modeling for Predicting Missing HIV Prevalence Rates Among Key Populations.**](https://doi.org/10.1093/jrsssa/qnad113)  
+  *Journal of the Royal Statistical Society: Series A (Statistics in Society)*, 187(2), 2024.
 
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Lan Z.  
-  **Correlated Wishart Matrices Classification via an Expectation-Maximization Composite Likelihood-Based Algorithm.**  
+  **Zhou Lan**.  
+  [**Correlated Wishart Matrices Classification via an Expectation-Maximization Composite Likelihood-Based Algorithm.**](https://doi.org/10.4310/22-SII770)  
   *Statistics and Its Interface*, 17(2):173–185, 2024.
 
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Lan Z, Reich BJ, Bandyopadhyay D.  
-  **A Spatial Bayesian Semiparametric Mixture Model for Positive Definite Matrices with Applications in Diffusion Tensor Imaging.**  
+  **Zhou Lan**, Brian J. Reich, Dipankar Bandyopadhyay.  
+  [**A Spatial Bayesian Semiparametric Mixture Model for Positive Definite Matrices with Applications in Diffusion Tensor Imaging.**](https://doi.org/10.1002/cjs.11601)  
   *Canadian Journal of Statistics*, 49(1):129–149, 2021.
 
 - <span style="background:#B279A2;color:white;padding:2px 6px;border-radius:4px;">Statistical Methods</span>  
-  Lan Z, Reich BJ, Guinness J, Bandyopadhyay D, Ma L, Moeller FG.  
-  **Geostatistical Modeling of Positive Definite Matrices: An Application to Diffusion Tensor Imaging.**  
-  *Biometrics*, 2021.
+  **Zhou Lan**, Brian J. Reich, Joseph Guinness, Dipankar Bandyopadhyay, Liangsuo Ma, F. Gerard Moeller.  
+  [**Geostatistical Modeling of Positive Definite Matrices: An Application to Diffusion Tensor Imaging.**](https://doi.org/10.1111/biom.13445)  
+  *Biometrics*, 78(2), 2022.
 
 - <span style="background:#F58518;color:white;padding:2px 6px;border-radius:4px;">Software</span>  
-  Lan Z, Zhao Y, Kang J, Yu T.  
-  **Bayesian Network Feature Finder (BANFF): an R Package for Gene Network Feature Selection.**  
+  **Zhou Lan**, Yize Zhao, Jian Kang, Tianwei Yu.  
+  [**Bayesian Network Feature Finder (BANFF): an R Package for Gene Network Feature Selection.**](https://doi.org/10.1093/bioinformatics/btw522)  
   *Bioinformatics*, 32(23):3685–3687, 2016.
