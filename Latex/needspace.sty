@@ -1,0 +1,18 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{needspace}[2026/11/28 LaTeX compatibility implementation]
+\makeatletter
+\newcommand{\Needspace}[1]{%
+  \par
+  \ifdim\pagegoal=\maxdimen
+  \else
+    \begingroup
+      \@tempdima=#1\relax
+      \advance\@tempdima-\dimexpr\pagegoal-\pagetotal\relax
+      \ifdim\@tempdima>\z@
+        \vskip0pt plus 1sp\nobreak
+        \pagebreak
+      \fi
+    \endgroup
+  \fi
+}
+\makeatother
