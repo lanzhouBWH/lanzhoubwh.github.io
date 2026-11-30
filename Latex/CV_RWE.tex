@@ -15,6 +15,10 @@
 \usepackage{needspace}
 
 \definecolor{navyblue}{RGB}{0,54,123}
+\definecolor{heorblue}{RGB}{0,102,153}
+\definecolor{medicalgreen}{RGB}{46,125,50}
+\definecolor{clinicalorange}{RGB}{180,95,6}
+\definecolor{rdpurple}{RGB}{102,45,145}
 
 \newcommand{\PaperEntry}[7]{
 		\noindent #1, ``\href{#7}{#2}," \textit{#3} \textbf{#4}, #5 (#6).}
@@ -33,6 +37,10 @@
       \end{tabularx}
     \end{adjustwidth}
   \end{rSection}
+}
+
+\newcommand{\ProjectTag}[2]{%
+  \hfill \textcolor{#1}{\textbf{#2}}%
 }
 
 \name{\color{navyblue} Zhou (Joe) Lan}
@@ -85,6 +93,7 @@
 \item Leading the development of study protocols, statistical analysis plans (SAPs), and advanced analytics for observational studies based on claims and EHR data to evaluate treatment effectiveness and safety, including patient trajectory modeling and longitudinal outcome analyses across Sanofi therapeutic areas.
 \item Integrating novel health informatics techniques, including trial emulation and machine learning-based phenotyping, with advanced statistical methodologies, including causal inference and predictive modeling, to strengthen the RWE team's methodological toolkit.
 \item Managing team activities, including work planning and prioritization, technical mentorship, cross-functional collaboration, stakeholder communication, and timely delivery of high-quality analytical outputs.
+\item Developing generative AI and agentic AI workflows to enhance RWE analytics, including statistical-results quality control, scientific automation, and automated reporting.
 \end{rSubsection}
 
 \begin{rSubsection}{Brigham and Women's Hospital, Harvard Medical School}{Oct 2022 -- Jan 2026}{Investigator; Faculty Member in Medicine}{Boston, MA}
@@ -136,20 +145,28 @@
 
 \begin{rSection}{Representative Projects}
 
+\noindent\textbf{Project categories:}\quad
+\textcolor{heorblue}{\textbf{HEOR}}\quad
+\textcolor{medicalgreen}{\textbf{Medical Affairs}}\quad
+\textcolor{clinicalorange}{\textbf{Clinical Trial}}\quad
+\textcolor{rdpurple}{\textbf{R\&D}}\par\vspace{0.3em}
+
 \Needspace{8\baselineskip}
 \subsection*{\textcolor{navyblue}{Observational Studies Based on Claims/EHR Data for Epidemiological Investigation}}
 
 \begin{itemize}
 
-\item \textbf{Project 1 (Sanofi): Treatment Patterns for Relapsing-Remitting Multiple Sclerosis (RRMS) Therapy:} 
+\item \textbf{Project 1 (Sanofi): Treatment Patterns for Relapsing-Remitting Multiple Sclerosis (RRMS) Therapy:} \ProjectTag{heorblue}{HEOR}
 \begin{itemize}
+     \setlength\itemsep{-0.3em}
     \item Built and validated patient cohorts from the large \textbf{MarketScan} database to study therapy patterns among new users of relapsing-remitting multiple sclerosis (RRMS) therapies.
-    \item Constructed and visualized treatment trajectories to analyze treatment duration and switching patterns.
+    \item Constructed and visualized treatment trajectories to analyze treatment-pattern endpoints, including treatment discontinuation, treatment switching, and treatment augmentation.
     \item Performed unsupervised clustering of treatment patterns using K-means based on the number of switches and time to terminal treatment.
 \end{itemize}
 
-\item \textbf{Project 2 (BWH/HMS): Real-World Evaluation of Statin Therapy Effectiveness in Patients with Diabetes:} 
+\item \textbf{Project 2 (BWH/HMS): Real-World Evaluation of Statin Therapy Effectiveness in Patients with Diabetes:} \ProjectTag{heorblue}{HEOR}
 \begin{itemize}
+     \setlength\itemsep{-0.3em}
     \item Built and validated patient cohorts from large \textbf{EHR repositories} to study statin initiation and treatment patterns in diabetes care.
     \item Applied \textbf{advanced causal inference} methods, including propensity score weighting, mediation modeling, and competing-risks Cox survival models, to evaluate cardiovascular outcomes.
     \item Led statistical methodology and results interpretation; contributed methods and results sections for peer-reviewed publications.
@@ -161,8 +178,9 @@
     \end{itemize}
 \end{itemize}
 
-\item \textbf{Project 3 (BWH/HMS): Causal Survival Analysis for Cardiovascular Events in Patients Treated with Sulfonylureas: A Target Trial Emulation} 
+\item \textbf{Project 3 (BWH/HMS): Causal Survival Analysis for Cardiovascular Events in Patients Treated with Sulfonylureas: A Target Trial Emulation} \ProjectTag{heorblue}{HEOR}
 \begin{itemize}
+     \setlength\itemsep{-0.3em}
     \item Participated in a target trial emulation process using observational data from 12 health systems and insurance plans across the US for people with T2D and hyperglycemia.
     \item Performed causal survival analysis to evaluate the time-varying treatment effects of individual sulfonylureas (glimepiride, glipizide, and glyburide) versus DPP-4 inhibitors (DPP4i).
     \begin{itemize}
@@ -172,14 +190,16 @@
     \end{itemize}
 \end{itemize}
 
-\item \textbf{Project 4 (BWH/HMS): Evaluating Reliability of NLP-Derived Clinical Variables in Real-World Epidemiologic Analyses:} 
+\item \textbf{Project 4 (BWH/HMS): Evaluating Reliability of NLP-Derived Clinical Variables in Real-World Epidemiologic Analyses:} \ProjectTag{rdpurple}{R\&D}
 \begin{itemize}
+     \setlength\itemsep{-0.3em}
    \item Proposed and led a methodological study evaluating how \textbf{NLP extraction errors from clinical notes} affect causal and epidemiologic inference in real-world data research.
    \item Designed and executed \textbf{Monte Carlo simulation experiments} using high-performance computing to quantify downstream bias under different NLP error scenarios.  
    \textit{Code: \url{https://github.com/lanzhouBWH/NLP-Downstream-Impact}}
    \item Demonstrated the importance of \textbf{data validation and error modeling} in clinical AI pipelines to support robust RWE and regulatory-grade analytics.
    \item Publications/Reports:
     \begin{itemize}
+         \setlength\itemsep{-0.3em}
         \item \PaperEntry{\underline{Zhou Lan}, Alexander Turchin}{Impact of Possible Errors in NLP-Derived Data on Downstream Epidemiologic Analysis}{JAMIA Open}{6}{4}{2023}{https://doi.org/10.1093/jamiaopen/ooad111} DOI: 10.1093/jamiaopen/ooad111
     \end{itemize}
 \end{itemize}
@@ -192,10 +212,19 @@
 \subsection*{\textcolor{navyblue}{EHR Databases for Evaluating Predictive Performance of Biomarkers}}
 
 \begin{itemize}
-
-\item \textbf{Project 1 (CORE/Yale): Digital Cardiac Monitoring and Predictive Modeling for ICD Pacing Risk:} 
+\item \textbf{Project 1 (Sanofi): Disease-Risk Calculator for ITP Patients Using Clinical Laboratory Tests and NLP-Based EHR Data:} \ProjectTag{medicalgreen}{Medical Affairs}
 \begin{itemize}
-    \setlength\itemsep{-0.15em}
+    \setlength\itemsep{-0.3em}
+    \item Represented Sanofi in vendor negotiations for NLP-based EHR data procurement to develop a disease-risk calculator for patients with immune thrombocytopenia (ITP).
+    \item Developed the statistical analysis plan for time-varying Cox regression models to predict thromboembolic event risk in ITP patients using EHR data that included clinical laboratory tests as biomarkers.
+\end{itemize}
+\end{itemize}
+
+\begin{itemize}
+
+\item \textbf{Project 2 (CORE/Yale): Digital Cardiac Monitoring and Predictive Modeling for ICD Pacing Risk:} \ProjectTag{medicalgreen}{Medical Affairs}
+\begin{itemize}
+    \setlength\itemsep{-0.3em}
     \item Built study cohorts from multi-institutional cardiac device registry data, including Boston Scientific's ALTITUDE database and the NCDR ICD Registry, by architecting and implementing scalable analytic pipelines.
     \item Led statistical modeling to identify \textbf{predictors of right ventricular pacing} in patients receiving implantable cardioverter-defibrillators (ICDs), using variable selection and predictive modeling approaches.
     \item Contributed expertise in \textbf{clinical device signal analytics, clinical interpretation, and validation} in collaboration with cardiologists, electrophysiologists, and device-engineering specialists.
@@ -205,7 +234,7 @@
     \end{itemize}
 \end{itemize}
 
-\item \textbf{Project 2 (BWH/HMS): Non-Invasive MRI Biomarkers for Tumor Profiling:} 
+\item \textbf{Project 3 (BWH/HMS): Non-Invasive MRI Biomarkers for Tumor Profiling:} \ProjectTag{medicalgreen}{Medical Affairs}
 \begin{itemize}
     \setlength\itemsep{-0.3em}
     \item Constructed real-world patient cohorts from clinical records to evaluate \textbf{clinical, molecular, and radiological predictors} of outcomes in astrocytoma and IDH-mutant glioma.
@@ -229,13 +258,14 @@
 
 \begin{itemize}
 
-\item \textbf{Project 1 (BWH/HMS): Apixaban for Extended Treatment of Provoked Venous Thromboembolism: HI-PRO Trial} 
+\item \textbf{Project 1 (BWH/HMS): Apixaban for Extended Treatment of Provoked Venous Thromboembolism: HI-PRO Trial} \ProjectTag{clinicalorange}{Clinical Trial}
 \begin{itemize}
     \setlength\itemsep{-0.3em}
     \item Performed \textbf{study design} and \textbf{primary and secondary endpoint analyses}, generating \textbf{regulatory-grade evidence} consistent with clinical trial standards.
     \item Contributed to \textbf{clinical trial manuscripts and regulatory documentation}, including statistical interpretation and reporting aligned with ICH E9 guidelines.
     \item Publications/Reports:
     \begin{itemize}
+         \setlength\itemsep{-0.3em}
         \item \PaperEntry{{Gregory Piazza}, Behnood Bikdeli, Arvind K. Pandey, Darsiya Krishnathasan, Candrika D. Khairani, Antoine Bejjani, Ruth H. Morrison, Heather Hogan, Sina Rashedi, Mariana Pfeferman, Junyang Lou, John Fanikos, Nicole Porio, Lisa Rosenbaum, Piotr Sobieszczyk, \underline{Zhou Lan}, Marie Gerhard-Herman, Umberto Campia, Samuel Z. Goldhaber, for the HI-PRO Trial Investigators}{Apixaban for Extended Treatment of Provoked Venous Thromboembolism: HI-PRO Trial}{New England Journal of Medicine}{393}{}{2025}{https://doi.org/10.1056/NEJMoa2509426} DOI: 10.1056/NEJMoa2509426
     \end{itemize}
 \end{itemize}
@@ -250,9 +280,9 @@
 
 \begin{itemize}
 
-\item \textbf{Project 1 (BWH/HMS): Machine Learning and AI Methods for Analyzing Brain White Matter Bundles Using Large Biobank Data: Human Connectome Project--Young Adults Data} 
+\item \textbf{Project 1 (BWH/HMS): Machine Learning and AI Methods for Analyzing Brain White Matter Bundles Using Large Biobank Data: Human Connectome Project--Young Adults Data} \ProjectTag{rdpurple}{R\&D}
 \begin{itemize}
-
+ \setlength\itemsep{-0.3em}
     \item Developed a scalable \textbf{multimodal neuroimaging analytics pipeline} using \textit{UKFTractography} and \textit{WhiteMatterAnalysis} for over 1,000 participants from the Human Connectome Project.
     \item Developed a \textbf{novel statistical framework, Fiber Microstructure Quantile Regression}, for white-matter biomarker discovery, addressing high-dimensional tractography, spatial correlation, and heterogeneity across fiber bundles.
     \item Applied and evaluated \textbf{deep learning techniques} for cerebellar tract segmentation and neuroanatomical mapping.
@@ -260,20 +290,22 @@
     \item Built a reproducible, Docker-based \textbf{open-source software pipeline} for tractography analytics and visualization using computer-vision techniques. GitHub: \url{https://github.com/lanzhouBWH}
     \item Publications/Reports:
     \begin{itemize}
-    \setlength\itemsep{-0.4em}
+    \setlength\itemsep{-0.3em}
         \item \PaperEntry{\underline{Zhou Lan}, Yuqian Chen, Jarrett Rushmore, Leo Zekelman, Nikos Makris, Yogesh Rathi, Alexandra J. Golby, Fan Zhang, and Lauren J. O'Donnell}{Fiber Microstructure Quantile Regression: A Novel Statistical Approach for Analyzing White Matter Bundles from Periphery to Core}{Imaging Neuroscience}{3}{11}{2025}{https://doi.org/10.1162/imag_a_00569} DOI: 10.1162/imag\_a\_00569
         \item \PaperEntry{Leo R. Zekelman, Suheyla Cetin-Karayumak, Yuqian Chen, Melyssa Almeida, Jon Haitz Legarreta, Jarrett Rushmore, Steve Pieper, \underline{Zhou Lan}, John E. Desmond, Lissa C. Baird, Nikos Makris, Yogesh Rathi, Fan Zhang, Alexandra J. Golby, Lauren J. O’Donnell}{Consistent Cerebellar Pathway-Cognition Associations Across Pre-Adolescents and Young Adults: A Diffusion MRI Study of 9000+ Participants}{bioRxiv}{}{}{2025}{https://doi.org/10.1101/2025.02.05.636737} DOI: 10.1101/2025.02.05.636737
         \item \PaperEntry{Legarreta, Jon Haitz, \underline{Zhou Lan}, Yuqian Chen, Fan Zhang, Edward Yeterian, Nikos Makris, Jarrett Rushmore, Yogesh Rathi, and Lauren J. O’Donnell}{Towards an Informed Choice of Diffusion MRI Image Contrasts for Cerebellar Segmentation}{Human Brain Mapping}{46}{11}{2025}{https://doi.org/10.1002/hbm.70317} DOI: 10.1002/hbm.70317
     \end{itemize}
 \end{itemize}
 
-\item \textbf{Project 2 (BWH/HMS): Magnetic Resonance Spectroscopy-Based Imaging Biomarker Development for Functional Neurological Disorder in Children and Adolescents Using Machine Learning Methods} 
+\item \textbf{Project 2 (BWH/HMS): Magnetic Resonance Spectroscopy-Based Imaging Biomarker Development for Functional Neurological Disorder in Children and Adolescents Using Machine Learning Methods} \ProjectTag{rdpurple}{R\&D}
 \begin{itemize}
+     \setlength\itemsep{-0.3em}
     \item Developed \textbf{NMetNet}, a novel Bayesian network-based statistical framework using Bayesian graphical lasso for identifying \textbf{neurometabolic imaging biomarkers} in pediatric FND.
     \item Led analysis of high-dimensional MRS data to quantify metabolite interactions and distinguish FND patients from controls using \textbf{interpretable network-based machine learning}.
     \item Advanced noninvasive biomarker research for pediatric neurological disease, supporting precision diagnostics and early disease characterization.
     \item Publications/Reports:
     \begin{itemize}
+         \setlength\itemsep{-0.3em}
         \item \PaperEntry{\underline{Zhou Lan}, Sheryl Foster, Molly Charney, Max van Grinsven, Katherine Breedlove, Kasia Kozlowska, Alexander Lin}{Neurometabolic Network for Functional Neurological Disorder in Children and Adolescents}{NeuroImage: Clinical}{46}{}{2025}{https://doi.org/10.1016/j.nicl.2025.103767} DOI: 10.1016/j.nicl.2025.103767
     \end{itemize}
 \end{itemize}
